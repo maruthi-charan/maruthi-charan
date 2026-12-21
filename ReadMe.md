@@ -1,15 +1,43 @@
-# 💫 About Me:
-🔭 I’m currently working on AI-powered applications, intelligent automation, and full-stack web development.<br><br>👯 I’m looking to collaborate on open-source projects, AI/ML applications, and real-world software solutions.<br><br>🤝 I’m looking for help with advanced AI engineering, scalable system design, and cloud infrastructure.<br><br>🌱 I’m currently learning Generative AI, LLMs, AI Agents, Cloud Computing, and DevOps.<br><br>💬 Ask me about Python, Machine Learning, Deep Learning, Data Science, SQL, and Web Development.<br><br>⚡ Fun fact: I love automating repetitive tasks and turning everyday problems into software projects.
+<img src="./vizag.svg" width="100%" alt="Maruthi Charan — Software development and data science. A lighthouse on the Vizag coast at dusk.">
 
+**నమస్కారం! I’m Maruthi.** I switch between Telugu and English every day, so I built [Orbit](https://github.com/maruthi-charan/orbit) to work in both. I’m looking for an entry-level role in software development or data.
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=maruthi-charan&theme=dark)<br/>
-![](https://streak-stats.demolab.com/?user=maruthi-charan&theme=dark&hide_border=false)<br/>
-![Top languages by repository](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=maruthi-charan&theme=dark)
+[LinkedIn](https://www.linkedin.com/in/maruthi-charan-veluvarthi-141b622b4) &nbsp; · &nbsp; [All repositories](https://github.com/maruthi-charan?tab=repositories) &nbsp; · &nbsp; [Banner SVG](https://github.com/maruthi-charan/maruthi-charan/blob/main/vizag.svg)
 
----
-[![](https://komarev.com/ghpvc/?username=maruthi-charan&icon=0&color=0)](https://visitcount.itsvg.in)
+## Try my work
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### [Orbit](https://github.com/maruthi-charan/orbit) &nbsp; · &nbsp; JavaScript
+
+Attach a text file and type `వెతుకు: ఉద్యోగం` or `find: ఉద్యోగం`. Both commands return matching lines with their line numbers. Search runs in your browser without an API key.
+
+[Run Orbit locally](https://github.com/maruthi-charan/orbit#run-locally) &nbsp; · &nbsp; [More Telugu commands](https://github.com/maruthi-charan/orbit#telugu-commands)
+
+### [CIN & LLPIN Checker](https://github.com/maruthi-charan/filesure-cin-checker) &nbsp; · &nbsp; JavaScript
+
+Check the format of Indian company and LLP identifiers in bulk. [Open the demo](https://cin-checker-maruthi.bravestoat16384.chatgpt.site/), choose **Try sample data**, then **Check identifiers**. Can you spot the one invalid entry?
+
+<details>
+<summary>See the answer</summary>
+
+The fourth entry uses `ZZ` as its state code. The checker flags that field and keeps the original line number so you can fix the source file. A valid format alone doesn’t prove that a company is registered.
+
+[Read the validation tests](https://github.com/maruthi-charan/filesure-cin-checker/blob/main/checker.test.js)
+
+</details>
+
+### [HTTP Log Triage](https://github.com/maruthi-charan/http-log-triage) &nbsp; · &nbsp; Python
+
+Two servers log errors at `09:01:03 +0530` and `03:31:30 +0000` on the same day. How far apart are they?
+
+<details>
+<summary>Reveal the time difference</summary>
+
+**27 seconds.** The first timestamp is 03:31:03 UTC. Converting both to UTC puts the 502 and 503 in the same minute. My command-line tool groups these errors and exports a report without IP addresses or request paths.
+
+[Sample log](https://github.com/maruthi-charan/http-log-triage/blob/main/sample.log) &nbsp; → &nbsp; [Generated report](https://github.com/maruthi-charan/http-log-triage/blob/main/example-report.md)
+
+</details>
+
+## Computer vision
+
+For my B.Tech in CSE (Data Science), I worked on **pancreas segmentation**. The goal was to label individual pixels in CT images. Explore the [notebook](https://github.com/maruthi-charan/PANCREATIC/blob/main/pancrease-ct.ipynb) or compare a [CT slice](https://github.com/maruthi-charan/PANCREATIC/blob/main/img_00000.png) with its [mask](https://github.com/maruthi-charan/PANCREATIC/blob/main/mask_00000.png).
