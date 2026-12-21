@@ -1,15 +1,31 @@
-# 💫 About Me:
-🔭 I’m currently working on AI-powered applications, intelligent automation, and full-stack web development.<br><br>👯 I’m looking to collaborate on open-source projects, AI/ML applications, and real-world software solutions.<br><br>🤝 I’m looking for help with advanced AI engineering, scalable system design, and cloud infrastructure.<br><br>🌱 I’m currently learning Generative AI, LLMs, AI Agents, Cloud Computing, and DevOps.<br><br>💬 Ask me about Python, Machine Learning, Deep Learning, Data Science, SQL, and Web Development.<br><br>⚡ Fun fact: I love automating repetitive tasks and turning everyday problems into software projects.
+# Maruthi Charan
 
+I build tools for reading logs, working with documents and checking data in the browser. I also explore medical image segmentation with Python.
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=maruthi-charan&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=maruthi-charan&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=maruthi-charan&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+B.Tech in Computer Science and Engineering (Data Science), 2026 · Visakhapatnam, India
 
----
-[![](https://komarev.com/ghpvc/?username=maruthi-charan&icon=0&color=0)](https://visitcount.itsvg.in)
+## Selected projects
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+| Project | What you can try | Built with |
+| --- | --- | --- |
+| [Orbit](https://github.com/maruthi-charan/orbit) | Search an attachment in English or Telugu, take notes and export documents. AI chat is optional. | JavaScript, Python, Chrome extensions |
+| [HTTP Log Triage](https://github.com/maruthi-charan/http-log-triage) | Find the peak minute for server errors across time zones and create a report without copying raw requests. | Python, unittest |
+| [CIN & LLPIN Checker](https://github.com/maruthi-charan/filesure-cin-checker) | Validate batches of Indian company and LLP identifiers, inspect field errors and export filtered results. | JavaScript, CSV |
+| [Pancreas segmentation](https://github.com/maruthi-charan/PANCREATIC) | Explore an academic CT image segmentation notebook, sample masks and a Flask prototype. | Python, Jupyter, Flask |
+
+## Try a project in a minute
+
+With Python 3.10+ and Git installed, run these commands to analyze a synthetic log and verify the results. On Windows, use `py` in place of `python3`.
+
+```sh
+git clone https://github.com/maruthi-charan/http-log-triage.git
+cd http-log-triage
+python3 triage.py sample.log
+python3 -m unittest -v
+```
+
+The example combines two time zones. Both server errors land in the same minute after conversion to UTC.
+
+## Connect
+
+I’m open to entry-level opportunities in software development, IT support and data analysis. [Connect on LinkedIn](https://www.linkedin.com/in/maruthi-charan-veluvarthi-141b622b4/).
